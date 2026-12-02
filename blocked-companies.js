@@ -1,5 +1,6 @@
 window.NB_BLOCKED_COMPANIES = [
 "HonorVet Technologies",
+"real chemistry",
 "iLocatum",
 "IMCS",
 "INSPYR Solutions",
