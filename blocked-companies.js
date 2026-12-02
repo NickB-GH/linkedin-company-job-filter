@@ -1968,4 +1968,15 @@ window.NB_BLOCKED_COMPANIES = [
 "Aquent",
 "eTeam",
 "Flipper Devices Inc",
+  "HonorVet Technologies",
+"iLocatum",
+"IMCS",
+"INSPYR Solutions",
+"Joblet-AI",
+"SMARTFOX",
+"V Group Inc."
+"Aditi Consulting",
+"Daley And Associates, LLC",
+"Solomon Page",
+"TekWissen India",
 ];
