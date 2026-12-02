@@ -1911,7 +1911,7 @@ window.NB_BLOCKED_COMPANIES = [
 "zulay kitchen",
 "zurn elkay",
 "zwift",
-  "24 Seven Talent",
+"24 Seven Talent",
 "Belcan",
 "C2 Graphics Productivity Solutions",
 "HRConnects",
@@ -1968,7 +1968,7 @@ window.NB_BLOCKED_COMPANIES = [
 "Aquent",
 "eTeam",
 "Flipper Devices Inc",
-  "HonorVet Technologies",
+"HonorVet Technologies",
 "iLocatum",
 "IMCS",
 "INSPYR Solutions",
@@ -1979,4 +1979,5 @@ window.NB_BLOCKED_COMPANIES = [
 "Daley And Associates, LLC",
 "Solomon Page",
 "TekWissen India",
+"hired",
 ];
