@@ -1979,5 +1979,5 @@ window.NB_BLOCKED_COMPANIES = [
 "Daley And Associates, LLC",
 "Solomon Page",
 "TekWissen India",
-"hired",
+"Hired",
 ];
